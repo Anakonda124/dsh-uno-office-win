@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="LibreOffice Writer fork">
+  <rect x="8" y="4" width="48" height="56" rx="6" fill="#f7f7f8" stroke="#4a5a73" stroke-width="2.5"/>
+  <path d="M38 4v14h18" fill="#dde5f0" stroke="#4a5a73" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="16" y="26" width="32" height="3" rx="1.5" fill="#4a5a73"/>
+  <rect x="16" y="34" width="32" height="3" rx="1.5" fill="#7d8ba1"/>
+  <rect x="16" y="42" width="22" height="3" rx="1.5" fill="#7d8ba1"/>
+  <rect x="16" y="50" width="26" height="3" rx="1.5" fill="#2f7d4f"/>
+</svg>
